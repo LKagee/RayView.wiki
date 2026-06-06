@@ -2,7 +2,7 @@
 Initialize sdl struct elements.
 
 ## Header File
-Defined in: [ppm.h](https://github.com/LKagee/RayView/blob/main/src/include/ppm.h)
+Defined in: [render.h](https://github.com/LKagee/RayView/blob/main/src/include/render.h)
 
 ## Syntax
 `void* r_setupSDL(sdl* SDL, int viewport_width, int viewport_height);`
