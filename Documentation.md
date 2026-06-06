@@ -1,2 +1,2 @@
 # render.h
-[r_setupSDL();](Home)
+[r_setupSDL();](R_SETUPSDL())
