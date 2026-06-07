@@ -23,3 +23,6 @@ The conversion between PPM image coordinates (viewport) and screen pixel coordin
 
 ## Version
 This function has been available since RayView 1.0.0.
+
+## See Also
+[Computer Graphics from Scratch](https://www.gabrielgambetta.com/computer-graphics-from-scratch/02-basic-raytracing.html)
