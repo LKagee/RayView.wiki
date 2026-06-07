@@ -9,7 +9,7 @@ Defined in: [render.h](https://github.com/LKagee/RayView/blob/main/src/include/r
 
 ## Function Parameters
 
-| [sdl](https://github.com/LKagee/RayView/blob/main/src/include/render.h#L21)*    | SDL |  An sdl structure needed to access window, window_surface, and surface members.   |
+| [sdl](https://github.com/LKagee/RayView/blob/main/src/include/render.h#L21)*    | SDL |  An sdl structure needed to access viewport_width, viewport_height, window, window_surface, and surface members.   |
 | :--------: | :-------: | :------ |
 | int      | viewport_width    | The width of the window in pixels.        |
 | int      | viewport_height   | The height of the window in pixels.       |
